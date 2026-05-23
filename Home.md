@@ -1,6 +1,10 @@
 # Welcome to the Apex Architect IDE Wiki
 Welcome to the central homepage for the **Apex Architect IDE** documentation. Apex Architect is a browser-based, multi-language development environment engineered to bring code editing, web sandboxing, and real-time AI assistance into a single unified workspace.
 Whether you are looking to run local scripts, prototype a responsive web interface, or experiment with the latest open-source large language models, this wiki contains everything you need to get configured and coding.
+## Wiki navigation 
+
+[[wiki full]]
+
 ## 🛠️ Feature Overview
 ### 1. Code Editor & In-Browser Runtimes
 The main workspace features a responsive split-panel design powered by the **Monaco Editor**.
