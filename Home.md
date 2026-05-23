@@ -5,6 +5,8 @@ Whether you are looking to run local scripts, prototype a responsive web interfa
 
 [[wiki full]]
 
+[[Monaco Editor Integration & Core Lifecycle]]
+
 ## 🛠️ Feature Overview
 ### 1. Code Editor & In-Browser Runtimes
 The main workspace features a responsive split-panel design powered by the **Monaco Editor**.
